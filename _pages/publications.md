@@ -98,7 +98,7 @@ Xiaomeng Wang, Zhimei Ren, and Jiancheng Ye. _[AMIA Summits on Translational Sci
  Yu Gui\*, Ying Jin\*, and Zhimei Ren\*. _[Neural Information Processing Systems (NeurIPS), 2024](https://proceedings.neurips.cc/paper_files/paper/2024/hash/870ccde24673d3970a680bb48496ed63-Abstract-Conference.html)_{: .publication-venue}
 
 **Boosting e-BH via conditional calibration** [arXiv](https://arxiv.org/abs/2404.17562) | [reproduction code](https://github.com/leejunu/e-bh-cc) | [talk](https://drive.google.com/file/d/1XC1q4iDULb0d58wztZgSaDU_PWUNxidR/view)  
-Junu Lee and Zhimei Ren _Journal of Royal Statistical Society: Series B (JRSS-B), 2026+_{: .publication-venue}   
+Junu Lee and Zhimei Ren. _Journal of Royal Statistical Society: Series B (JRSS-B), 2026+_{: .publication-venue}   
 2026 ICSA Junior Researcher Award
 
 **Confidence on the Focal: Conformal Prediction with Selection-Conditional Coverage** [arXiv](https://arxiv.org/abs/2403.03868) | [reproduction code](https://github.com/ying531/JOMI-paper)  
