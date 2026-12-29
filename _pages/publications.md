@@ -19,6 +19,13 @@ _styles: |
 ###### 2026
 
 ---
+**Adaptive sample splitting for large-scale testing of composite hypotheses** [arXiv](https://arxiv.org/abs/2612.44988) | [reproduction code](https://github.com/yugjerry/adaptive-sample-splitting) | [R package](https://github.com/yugjerry/adaplan)  
+Yu Gui, Michal Engelman, Pamela Herd, Kamil Sicinski, Dylan S. Small, Zhimei Ren 
+
+
+**Tradeoff between long-term and training-conditional coverage in online conformal prediction** [arXiv](https://arxiv.org/abs/2612.42565)| [reproduction code](https://github.com/faketomatoes/BarrierCP)  
+Jiadong Liang, Zhimei Ren, Yuxin Chen
+
 **Doubly robust mediation analysis of recurrent events with time-varying mediators and a terminal event** [arXiv](https://arxiv.org/abs/2612.12364)  
 Yu Gui, Zhimei Ren, Dylan Small, Ashkan Ertefaie 
 
